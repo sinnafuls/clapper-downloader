@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing: never commit keys or their passwords
+keystore.properties
+certs/
+*.jks
+*.keystore
+
+# Outputs
+*.apk
+*.aab
+*.apks
+*.xapk
+*.idsig
+
+# IDEs
+.idea/
+.vscode/
+*.iml
